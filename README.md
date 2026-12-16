@@ -1,42 +1,37 @@
-# data-analytics
+# Data Analytics
+
 A collection of data analytics and machine learning projects.
 
-Projects
+## Projects
 
-1. E-Commerce Analytics
+### 1. SQL E-Commerce Analytics
 
 E-commerce data analysis using SQL and PostgreSQL.
 
-Tools: SQL, PostgreSQL, Python, Pandas.
+**Tools:** SQL, PostgreSQL, Python, Pandas.
 
-2. Marketing A/B Testing
+### 2. Marketing A/B Testing
 
 Analysis of marketing campaign performance using A/B testing and statistical methods.
 
-Tools: Python, Pandas, NumPy, SciPy, Statsmodels, Matplotlib.
+**Tools:** Python, Pandas, NumPy, SciPy, Statsmodels, Matplotlib.
 
-3. Customer Churn Prediction
+### 3. Customer Churn Prediction
 
 Customer churn prediction using machine learning and a Streamlit application.
 
-Tools: Python, Pandas, NumPy, Scikit-learn, Streamlit, Jupyter Notebook.
+**Tools:** Python, Pandas, NumPy, Scikit-learn, Streamlit, Jupyter Notebook.
 
-Skills
+## Skills
 
-SQL and PostgreSQL
+- SQL and PostgreSQL
+- Python and Pandas
+- Data Analysis and EDA
+- A/B Testing
+- Statistical Analysis
+- Machine Learning
+- Data Visualization
 
-Python and Pandas
-
-Data Analysis and EDA
-
-A/B Testing
-
-Statistical Analysis
-
-Machine Learning
-
-Data Visualization
-
-About
+## About
 
 This repository contains practical projects focused on data analysis, business analytics and machine learning.
